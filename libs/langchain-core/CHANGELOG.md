@@ -1,5 +1,11 @@
 # @langchain/core
 
+## 1.1.32
+
+### Patch Changes
+
+- [#10167](https://github.com/langchain-ai/langchainjs/pull/10167) [`ca826f6`](https://github.com/langchain-ai/langchainjs/commit/ca826f6fecae6087bf0dee7781ee80b587396ec1) Thanks [@colifran](https://github.com/colifran)! - feat: implement type inference for tool streams
+
 ## 1.1.31
 
 ### Patch Changes
